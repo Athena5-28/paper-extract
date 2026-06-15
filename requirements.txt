@@ -1,0 +1,24 @@
+# litextract runtime dependencies (§18). Python 3.13.
+#
+# Core (resolve / fetch / normalise):
+requests>=2.31
+lxml>=5.0
+pandas>=2.0
+# Cloudflare-capable transport (§6): impersonates a real Chrome TLS/JA3 + HTTP/2
+# fingerprint so bioRxiv full-text PDFs/JATS pass the managed JS challenge.
+# Optional — fetch.py falls back to `requests` (old 403 ceiling) if absent.
+curl_cffi>=0.7
+
+# Undeposited-data sub-pipeline (datarefs/, §9). Imported lazily, so the core
+# library imports fine without them:
+biopython>=1.83      # FASTA parsing (Bio.SeqIO)
+gemmi>=0.6           # mmCIF / PDB parsing (SEQRES -> sequence)
+openpyxl>=3.1        # .xlsx mutant/construct tables (pandas engine)
+pypdf>=4.0           # PDF text fallback when no GROBID backend (§7, normalise)
+
+# Tests run under pytest OR the bundled stdlib runner (tests/_runner.py);
+# pytest is optional — difflib and sqlite3 stand in for rapidfuzz/duckdb.
+# pytest>=8.0
+
+# Deferred LLM classifier (§19) would add:
+# anthropic>=0.40    # degrades to the regex role without a key

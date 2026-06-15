@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litextract"
+version = "0.1.0"
+description = "Literature Data Extractor — deposited accessions + undeposited data from an embedder CSV into a DOI-keyed corpus"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.31",
+    "lxml>=5.0",
+    "pandas>=2.0",
+    "curl_cffi>=0.7",  # Cloudflare-capable transport (§6); fetch falls back to requests if absent
+]
+
+[project.optional-dependencies]
+# Undeposited-data (B/C) parsing (§9). Imported lazily, so the core works without them.
+datarefs = ["biopython>=1.83", "gemmi>=0.6", "openpyxl>=3.1"]
+
+[project.scripts]
+litextract = "litextract.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["litextract*"]
+
+[tool.setuptools.package-data]
+litextract = ["py.typed"]

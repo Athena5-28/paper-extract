@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" type="main">Cryo-EM structure of a designed filament binder</title>
+      </titleStmt>
+    </fileDesc>
+    <profileDesc>
+      <abstract>
+        <div><p>We report a cryo-EM structure of a bacterial filament and a designed
+        binder, resolved at near-atomic resolution in 2021.</p></div>
+      </abstract>
+    </profileDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <body>
+      <div>
+        <head n="1">Introduction</head>
+        <p>Type IV pili are filamentous assemblies studied since 2019.</p>
+      </div>
+      <div>
+        <head n="2">Materials and methods</head>
+        <p>Coordinates were deposited in the Protein Data Bank under accession code 7XYZ
+        and in EMDB as EMD-12345. The reference sequence corresponds to UniProt accession
+        P12345.</p>
+      </div>
+      <div>
+        <head n="3">Results</head>
+        <p>The major pilin assembles into a helical filament; we compare to UniProt P0DTC2.</p>
+        <figure xml:id="tab_1">
+          <head>Table 1</head>
+          <figDesc>Cryo-EM structures and their PDB accessions</figDesc>
+          <table>
+            <row><cell>Construct</cell><cell>PDB ID</cell></row>
+            <row><cell>filament</cell><cell>8ABC</cell></row>
+          </table>
+        </figure>
+      </div>
+    </body>
+  </text>
+</TEI>

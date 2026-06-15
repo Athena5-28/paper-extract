@@ -1,0 +1,17 @@
+# Runtime: fetch cache + SQLite corpus store (§17) — never committed.
+corpus/
+output/
+examples/_demo_run/
+
+# Large binary corpus snapshots/backups — never committed.
+corpus.backup-pre-persist/
+*.backup-pre-persist/
+*.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
